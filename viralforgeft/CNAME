@@ -1,0 +1,14 @@
+# Custom Domain Configuration
+# Uncomment and replace with your custom domain if you have one
+# Example: viralforge.yourdomain.com
+
+# For GitHub Pages, your site will be available at:
+# https://yourusername.github.io/viralforge
+# or if using custom domain: https://viralforge.yourdomain.com
+
+# To use a custom domain:
+# 1. Uncomment the line below and replace with your domain
+# 2. Configure your domain's DNS to point to GitHub Pages
+# 3. Enable custom domain in repository settings
+
+# viralforge.yourdomain.com
